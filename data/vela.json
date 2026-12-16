@@ -1,0 +1,26 @@
+{
+  "id": "vela-esperanza",
+  "titulo": "Vela de esperanza",
+  "imagenes": {
+    "apagada": "assets/img/elementos/vela-apagada.webp",
+    "encendida": "assets/img/elementos/vela-encendida.webp"
+  },
+  "dimensiones": {
+    "ancho": 512,
+    "alto": 512
+  },
+  "estado_inicial": "apagada",
+  "accion": "Encender mi vela",
+  "mensaje_encendida": "Que esta luz nos recuerde que también podemos ser esperanza para alguien más.",
+  "persistencia": {
+    "tipo": "localStorage",
+    "alcance": "fecha local de Colombia",
+    "zona_horaria": "America/Bogota",
+    "clave": "novena2026.vela"
+  },
+  "publicar_intencion_automaticamente": false,
+  "alt": {
+    "apagada": "Vela de marfil apagada",
+    "encendida": "Vela de marfil encendida con una llama dorada"
+  }
+}

@@ -1,0 +1,36 @@
+CATALOGO DE PRODUCCION - RUTAS DEFINITIVAS PREVISTAS
+Estado inicial: pendiente. No se crean imagenes ni MP3 vacios.
+Este catalogo complementa y actualiza recursos-previstos.txt.
+Originales PNG en produccion\originales; WebP aprobados en assets\img.
+
+Portal maestro : assets\img\escenas\portada\portal-base.webp
+Virgen Maria : assets\img\personajes\maria\maria-base.webp
+San Jose : assets\img\personajes\jose\jose-base.webp
+Nino Jesus : assets\img\personajes\nino-jesus\nino-jesus-base.webp
+Angel Gabriel : assets\img\personajes\angeles\gabriel-base.webp
+Burrito : assets\img\personajes\animales\burrito-base.webp
+Buey : assets\img\personajes\animales\buey-base.webp
+Oveja : assets\img\personajes\animales\oveja-base.webp
+Estrella de Belen : assets\img\elementos\estrella-belen.webp
+Pesebre vacio : assets\img\elementos\pesebre-vacio.webp
+Vela de esperanza : assets\img\elementos\vela-base.webp
+Sagrada Familia : assets\img\escenas\portada\sagrada-familia.webp
+Reflexion dia 01 : assets\img\escenas\reflexiones\dia-01.webp
+Reflexion dia 02 : assets\img\escenas\reflexiones\dia-02.webp
+Reflexion dia 03 : assets\img\escenas\reflexiones\dia-03.webp
+Reflexion dia 04 : assets\img\escenas\reflexiones\dia-04.webp
+Reflexion dia 05 : assets\img\escenas\reflexiones\dia-05.webp
+Reflexion dia 06 : assets\img\escenas\reflexiones\dia-06.webp
+Reflexion dia 07 : assets\img\escenas\reflexiones\dia-07.webp
+Reflexion dia 08 : assets\img\escenas\reflexiones\dia-08.webp
+Reflexion dia 09 : assets\img\escenas\reflexiones\dia-09.webp
+Oracion todos los dias : assets\img\escenas\oraciones\oracion-todos-los-dias.webp
+Virgen Maria : assets\img\escenas\oraciones\oracion-virgen.webp
+San Jose : assets\img\escenas\oraciones\oracion-san-jose.webp
+Gozos : assets\img\escenas\oraciones\gozos.webp
+Nino Jesus : assets\img\escenas\oraciones\oracion-nino-jesus.webp
+Ofrecimiento : assets\img\escenas\ofrecimiento\nino-jesus-y-vela.webp
+Muro familiar : assets\img\escenas\luces-esperanza\portal-con-velas.webp
+Villancicos : assets\img\escenas\villancicos\angeles-y-pastores.webp
+Compromiso : assets\img\escenas\compromiso\nino-jesus-y-estrella.webp
+Despedida : assets\img\escenas\despedida\sagrada-familia.webp

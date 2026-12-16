@@ -1,0 +1,3 @@
+-- OPCIONAL. Elimina permanentemente las intenciones de 2026 y sus reacciones.
+-- Ejecutar solamente cuando decidas retirar los datos después de la celebración.
+-- delete from novena_private.intentions where prayer_date between date '2026-12-16' and date '2026-12-24';

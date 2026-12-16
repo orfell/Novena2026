@@ -1,0 +1,4 @@
+-- Sustituye el UUID de ejemplo por el ID de UNA intención revisada.
+-- Ejecuta únicamente la instrucción elegida (no ambas).
+-- update novena_private.intentions set status='approved' where id='UUID_AQUI' and status='pending';
+-- update novena_private.intentions set status='rejected' where id='UUID_AQUI' and status='pending';

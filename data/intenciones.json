@@ -1,0 +1,49 @@
+{
+  "id": "intenciones",
+  "titulo": "Oremos por las intenciones de nuestra Familia",
+  "imagen": "assets/img/escenas/portada/portal-base.webp",
+  "imagen_vela": "assets/img/elementos/vela-encendida.webp",
+  "monicion": "Al terminar nuestra Novena, unamos nuestras oraciones a las de todas las personas que nos acompañan. Presentemos al Niño Jesús las necesidades de nuestra Familia y de quienes, cerca o lejos, esperan una palabra de consuelo, un gesto de amor o una nueva oportunidad.",
+  "respuesta": "Te rogamos, óyenos.",
+  "peticiones": [
+    {
+      "numero": 1,
+      "texto": "Por nuestras familias, para que aprendamos a escucharnos, a compartir nuestro tiempo y a fortalecer nuestros vínculos con respeto, amor y comprensión."
+    },
+    {
+      "numero": 2,
+      "texto": "Por las personas enfermas, por quienes las cuidan y por quienes atraviesan dificultades, para que encuentren fortaleza, alivio y compañía."
+    },
+    {
+      "numero": 3,
+      "texto": "Por nuestros seres queridos que han partido y por quienes sienten su ausencia, para que Dios los acoja en su paz y sostenga nuestra esperanza."
+    },
+    {
+      "numero": 4,
+      "texto": "Por quienes viven en soledad, carecen de trabajo o de lo necesario, y por quienes sufren a causa de la violencia o la injusticia, para que encuentren apoyo y solidaridad."
+    },
+    {
+      "numero": 5,
+      "texto": "Por la reconciliación de nuestras familias y comunidades, para que aprendamos a perdonar, a dialogar y a construir la paz con nuestras decisiones."
+    },
+    {
+      "numero": 6,
+      "texto": "Por las intenciones que hemos confiado a Dios al encender nuestras velas y por aquellas que permanecen en el silencio del corazón."
+    }
+  ],
+  "momento_de_silencio": "En un momento de silencio, presentemos nuestras intenciones personales y las de quienes han pedido nuestra oración.",
+  "oracion_final": [
+    "Niño Jesús, recibe nuestras oraciones y las intenciones de cada persona que participa en esta Novena. Danos un corazón dispuesto a reconocer las necesidades de los demás y la generosidad para acompañarlos.",
+    "Que no nos limitemos a pedir por quienes sufren, sino que también sepamos ofrecerles nuestra presencia, nuestra ayuda y nuestro cariño. Que cada luz encendida sea un recordatorio de que podemos llevar esperanza a la vida de alguien más. Amén."
+  ],
+  "muro": {
+    "titulo": "Luces de Esperanza",
+    "invitacion": "Si lo deseas, comparte una intención para que otros puedan acompañarte con su oración.",
+    "publicacion_voluntaria": true,
+    "privada_por_defecto": true,
+    "anonimo_permitido": true,
+    "max_caracteres": 300,
+    "moderacion_previa": true,
+    "reaccion": "Amén"
+  }
+}

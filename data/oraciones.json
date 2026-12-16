@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "edicion": "Edición tradicional de la madre María Ignacia (Bertilda Samper Acosta), Bogotá 1956; transcripción digital de consulta, con acentuación actual.",
+  "fuente": "https://www.siemprenavidad.com/novena-de-aguinaldos/dia-1/",
+  "referencia_historica": "https://novenadenavidad.org/ediciones/tradicional-1956",
+  "oraciones_auxiliares": {
+    "gloria": {
+      "titulo": "Gloria al Padre",
+      "texto": "Gloria al Padre, y al Hijo, y al Espíritu Santo. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén."
+    },
+    "avemaria": {
+      "titulo": "Ave María",
+      "texto": "Dios te salve, María, llena eres de gracia; el Señor es contigo. Bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús. Santa María, Madre de Dios, ruega por nosotros, pecadores, ahora y en la hora de nuestra muerte. Amén."
+    },
+    "padrenuestro": {
+      "titulo": "Padre nuestro",
+      "texto": "Padre nuestro, que estás en el cielo, santificado sea tu Nombre; venga a nosotros tu reino; hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día; perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden; no nos dejes caer en la tentación, y líbranos del mal. Amén."
+    }
+  },
+  "oraciones": [
+    {
+      "id": "todos-los-dias",
+      "titulo": "Oración para todos los días",
+      "imagen": "assets/img/escenas/portada/portal-base.webp",
+      "parrafos": [
+        "Benignísimo Dios de infinita caridad, que tanto amasteis a los hombres, que les disteis en vuestro Hijo la mejor prenda de vuestro amor, para que, hecho hombre en las entrañas de una Virgen, naciese en un Pesebre para nuestra salud y remedio; yo, en nombre de todos los mortales, os doy infinitas gracias por tan soberano beneficio.",
+        "En retorno de él os ofrezco la pobreza, humildad y demás virtudes de vuestro Hijo humanado; suplicándoos por sus divinos méritos, por las tiernas lágrimas que derramó en el Pesebre, que dispongáis nuestros corazones con humildad profunda, con amor encendido, con total desprecio de todo lo terreno, para que Jesús recién nacido tenga en ellos su Cuna y more eternamente. Amén."
+      ],
+      "rezos_finales": [
+        {
+          "id": "gloria",
+          "repeticiones": 3
+        }
+      ]
+    },
+    {
+      "id": "santisima-virgen",
+      "titulo": "Oración a la Santísima Virgen",
+      "imagen": "assets/img/personajes/maria/maria-base.webp",
+      "parrafos": [
+        "Soberana María, que por vuestras grandes virtudes, y especialmente por vuestra humildad, merecisteis que todo un Dios os escogiese por Madre suya, os suplico que vos misma preparéis y dispongáis mi alma y la de todos los que en este tiempo hiciesen esta Novena, para el nacimiento espiritual de vuestro adorado Hijo.",
+        "¡Oh dulcísima Madre!, comunicadme algo del profundo recogimiento y divina ternura con que le aguardasteis vos, para que nos hagáis menos indignos de verle, amarle y adorarle por toda la eternidad."
+      ],
+      "rezos_finales": [
+        {
+          "id": "avemaria",
+          "repeticiones": 9,
+          "alternativas": [
+            3,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "san-jose",
+      "titulo": "Oración a San José",
+      "imagen": "assets/img/personajes/jose/jose-base.webp",
+      "parrafos": [
+        "¡Oh santísimo José, esposo de María y padre putativo de Jesús! Infinitas gracias doy a Dios porque os escogió para tan altos ministerios y os adornó con todos los dones proporcionados a tan excelente grandeza. Os ruego, por el amor que tuvisteis al Divino Niño, me abraséis en fervorosos deseos de verle y recibirle sacramentalmente, mientras en su divina Esencia le veo y le gozo en el Cielo. Amén."
+      ],
+      "rezos_finales": [
+        {
+          "id": "padrenuestro",
+          "repeticiones": 1
+        },
+        {
+          "id": "avemaria",
+          "repeticiones": 1
+        },
+        {
+          "id": "gloria",
+          "repeticiones": 1
+        }
+      ]
+    },
+    {
+      "id": "nino-jesus",
+      "titulo": "Oración al Niño Jesús",
+      "imagen": "assets/img/personajes/nino-jesus/nino-jesus-base.webp",
+      "parrafos": [
+        "Acordaos, oh dulcísimo Niño Jesús, que dijiste a la Venerable Margarita del Santísimo Sacramento, y en persona suya a todos vuestros devotos, estas palabras tan consoladoras para nuestra pobre humanidad agobiada y doliente: «Todo lo que quieras pedir, pídelo por los méritos de mi infancia, y nada te será negado». Llenos de confianza en Vos, oh Jesús, que sois la misma verdad, venimos a exponeros toda nuestra miseria. Ayúdanos a llevar una vida santa, para conseguir una eternidad bienaventurada.",
+        "Concédenos, por los méritos infinitos de vuestra Encarnación y de vuestra infancia, la gracia… de la cual necesitamos tanto. Nos entregamos a Vos, oh Niño omnipotente, seguros de que no quedará frustrada nuestra esperanza, y de que, en virtud de vuestra divina promesa, acogeréis y despacharéis favorablemente nuestra súplica. Amén."
+      ],
+      "rezos_finales": []
+    }
+  ],
+  "orden_tradicional": [
+    "todos-los-dias",
+    "consideracion-del-dia",
+    "santisima-virgen",
+    "san-jose",
+    "gozos",
+    "nino-jesus"
+  ]
+}

@@ -1,0 +1,21 @@
+*,*::before,*::after { box-sizing:border-box; }
+html { min-width:280px; scroll-padding-top:6rem; }
+body.novena { margin:0; color:var(--tinta); background:var(--marfil) url('../img/decorativos/textura-papel.webp') repeat; font:400 1rem/1.65 var(--font-body); }
+.novena img { max-width:100%; display:block; height:auto; }
+.novena h1,.novena h2,.novena h3 { font-family:var(--font-title); color:var(--madera); line-height:1.18; font-weight:600; margin:0 0 .65em; text-wrap:balance; }
+.novena h1 { font-size:clamp(2.05rem,4.3vw,3.5rem); letter-spacing:-.035em; }
+.novena h2 { font-size:clamp(1.65rem,3vw,2.25rem); }
+.novena h3 { font-size:1.3rem; }
+.novena p { margin:0 0 1em; }
+.novena button,.novena input,.novena textarea { font:inherit; }
+.novena a { color:var(--madera); text-underline-offset:.2em; }
+.novena :focus-visible { outline:3px solid #3F686D; outline-offset:4px; }
+.novena [hidden] { display:none!important; }
+.novena .shell { width:min(100% - 2rem,1050px); margin-inline:auto; }
+.novena main { padding-block:clamp(1.2rem,4vw,3rem); }
+.novena .reading { font-size:var(--reading-size); line-height:1.8; max-width:70ch; margin-inline:auto; overflow-wrap:break-word; }
+.novena .reading p:last-child { margin-bottom:0; }
+.novena .center { text-align:center; }
+.novena .muted { color:var(--muted); }
+.novena .skip { position:absolute; top:0; left:1rem; z-index:100; transform:translateY(-150%); background:var(--paper); padding:.6rem 1rem; }
+.novena .skip:focus { transform:none; }

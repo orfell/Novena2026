@@ -1,0 +1,60 @@
+{
+  "id": "gozos",
+  "titulo": "Gozos al Niño Jesús",
+  "imagen": "assets/img/personajes/angeles/gabriel-base.webp",
+  "fuente": "https://www.siemprenavidad.com/novena-de-aguinaldos/dia-1/",
+  "coro_inicial": "Dulce Jesús mío,\nmi Niño adorado.",
+  "respuesta": "¡Ven a nuestras almas!\n¡Ven, no tardes tanto!",
+  "coro_completo": "Dulce Jesús mío,\nmi Niño adorado.\n¡Ven a nuestras almas!\n¡Ven, no tardes tanto!",
+  "repetir_respuesta_despues_de_cada_estrofa": true,
+  "estrofas": [
+    {
+      "numero": 1,
+      "texto": "¡Oh Sapiencia suma\ndel Dios soberano,\nque a infantil alcance\nte rebajas sacro!\n¡Oh Divino Niño,\nven, para enseñarnos\nla prudencia que hace\nverdaderos sabios!"
+    },
+    {
+      "numero": 2,
+      "texto": "¡Oh Adonaí potente\nque a Moisés hablando,\nde Israel al pueblo\ndisteis los mandatos!\n¡Ah!, ¡ven prontamente\npara rescatarnos,\ny que un niño débil\nmuestre fuerte brazo!"
+    },
+    {
+      "numero": 3,
+      "texto": "¡Oh raíz sagrada\nde José, que en lo alto\npresentas al orbe\ntu fragante nardo!\n¡Dulcísimo Niño\nque has sido llamado\nLirio de los valles,\nbella flor del campo!"
+    },
+    {
+      "numero": 4,
+      "texto": "¡Llave de David\nque abre al desterrado\nlas cerradas puertas\nde regio palacio!\n¡Sácanos, oh Niño,\ncon tu blanda mano,\nde la cárcel triste\nque labró el pecado!"
+    },
+    {
+      "numero": 5,
+      "texto": "¡Oh lumbre de Oriente,\nsol de eternos rayos,\nque entre las tinieblas\ntu resplandor veamos!\n¡Niño tan precioso,\ndicha del cristiano,\nluzca la sonrisa\nde tus dulces labios!"
+    },
+    {
+      "numero": 6,
+      "texto": "¡Espejo sin mancha,\nsanto de los santos,\nsin igual imagen\ndel Dios soberano!\n¡Borra nuestras culpas,\nsalva al desterrado,\ny en forma de Niño\nda al mísero amparo!"
+    },
+    {
+      "numero": 7,
+      "texto": "¡Rey de las naciones,\nEmmanuel preclaro,\nde Israel anhelo,\npastor del rebaño!\n¡Niño que apacientas\ncon suave cayado\nya la oveja arisca,\nya el cordero manso!"
+    },
+    {
+      "numero": 8,
+      "texto": "¡Ábranse los cielos\ny llueva de lo alto\nbienhechor rocío\ncomo riego santo!\n¡Ven, hermoso Niño,\nven, Dios humanado!\n¡Luce, hermosa estrella,\nbrota, flor del campo!"
+    },
+    {
+      "numero": 9,
+      "texto": "¡Ven, que ya María\npreviene sus brazos,\ndo su Niño vean\nen tiempo cercano!\n¡Ven, que ya José,\ncon anhelo sacro,\nse dispone a hacerse\nde tu amor sagrario!"
+    },
+    {
+      "numero": 10,
+      "texto": "¡Del débil, auxilio,\ndel doliente, amparo,\nconsuelo del triste,\nluz del desterrado!\n¡Vida de mi vida,\nmi sueño adorado!\n¡Mi constante amigo,\nmi divino hermano!"
+    },
+    {
+      "numero": 11,
+      "texto": "¡Véante mis ojos\nde ti enamorado!\n¡Bese ya tus plantas!\n¡Bese ya tus manos!\n¡Prosternado en tierra\nte tiendo los brazos,\ny aún más que mis frases\nte dice mi llanto!"
+    },
+    {
+      "numero": 12,
+      "texto": "¡Ven, Salvador nuestro,\npor quien suspiramos!"
+    }
+  ]
+}

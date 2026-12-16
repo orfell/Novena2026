@@ -1,0 +1,196 @@
+Listado de rutas de carpetas para el volumen Documentos
+El número de serie del volumen es 1A68-A293
+D:\NOVENA
+|   .gitignore
+|   Actualizar_Estructura_Novena.bat
+|   index.html
+|   LEEME.txt
+|   manifest.json
+|   presentacion.html
+|   README.md
+|   referencia-sagrada-familia.webp
+|   Reparar_Estructura_Novena_v21.bat
+|   service-worker.js
+|   
++---assets
+|   +---audio
+|   |   +---ambientacion
+|   |   |       .gitkeep
+|   |   |       
+|   |   +---efectos
+|   |   |       .gitkeep
+|   |   |       
+|   |   +---narraciones
+|   |   |   +---oraciones
+|   |   |   |       .gitkeep
+|   |   |   |       
+|   |   |   \---reflexiones
+|   |   |           .gitkeep
+|   |   |           
+|   |   \---villancicos
+|   |           .gitkeep
+|   |           
+|   +---css
+|   |       animations.css
+|   |       components.css
+|   |       main.css
+|   |       responsive.css
+|   |       theme.css
+|   |       
+|   +---fonts
+|   |       .gitkeep
+|   |       
+|   +---icons
+|   |       .gitkeep
+|   |       
+|   +---img
+|   |   +---branding
+|   |   |       .gitkeep
+|   |   |       
+|   |   +---decorativos
+|   |   |       .gitkeep
+|   |   |       
+|   |   +---elementos
+|   |   |       .gitkeep
+|   |   |       
+|   |   +---escenas
+|   |   |   +---compromiso
+|   |   |   |       .gitkeep
+|   |   |   |       
+|   |   |   +---despedida
+|   |   |   |       .gitkeep
+|   |   |   |       
+|   |   |   +---luces-esperanza
+|   |   |   |       .gitkeep
+|   |   |   |       
+|   |   |   +---ofrecimiento
+|   |   |   |       .gitkeep
+|   |   |   |       
+|   |   |   +---oraciones
+|   |   |   |       .gitkeep
+|   |   |   |       
+|   |   |   +---portada
+|   |   |   |       .gitkeep
+|   |   |   |       
+|   |   |   +---reflexiones
+|   |   |   |       .gitkeep
+|   |   |   |       
+|   |   |   \---villancicos
+|   |   |           .gitkeep
+|   |   |           
+|   |   +---personajes
+|   |   |   |   .gitkeep
+|   |   |   |   
+|   |   |   +---angeles
+|   |   |   |       .gitkeep
+|   |   |   |       
+|   |   |   +---animales
+|   |   |   |       .gitkeep
+|   |   |   |       
+|   |   |   +---jose
+|   |   |   |       .gitkeep
+|   |   |   |       
+|   |   |   +---maria
+|   |   |   |       .gitkeep
+|   |   |   |       
+|   |   |   \---nino-jesus
+|   |   |           .gitkeep
+|   |   |           
+|   |   \---ui
+|   |           .gitkeep
+|   |           
+|   \---js
+|           app.js
+|           audio.js
+|           calendar.js
+|           helpers.js
+|           muro.js
+|           router.js
+|           storage.js
+|           vela.js
+|           
++---backend
+|   |   README.md
+|   |   
+|   +---functions
+|   |       .gitkeep
+|   |       
+|   \---migrations
+|           .gitkeep
+|           
++---data
+|       config.json
+|       intenciones-ejemplo.json
+|       novena.json
+|       oraciones.json
+|       presentacion.json
+|       reflexiones.json
+|       skin.json
+|       villancicos.json
+|       
++---docs
+|   |   arbol-directorios.txt
+|   |   catalogo-produccion.txt
+|   |   estructura-editorial.md
+|   |   identidad-visual.md
+|   |   legado-familia-martinez-cuenca.md
+|   |   mapa-de-contenidos.md
+|   |   recursos-previstos.txt
+|   |   
+|   +---fichas-personajes
+|   |       angeles.md
+|   |       animales.md
+|   |       jose.md
+|   |       maria.md
+|   |       nino-jesus.md
+|   |       
+|   \---referencias
+|           referencia-sagrada-familia.webp
+|           
++---pages
+|       creditos.html
+|       dia.html
+|       familia.html
+|       inicio.html
+|       luces-esperanza.html
+|       novena.html
+|       ofrecimiento.html
+|       
++---produccion
+|   +---audio
+|   |   +---guiones
+|   |   \---wav
+|   +---originales
+|   |   +---decorativos
+|   |   +---elementos
+|   |   +---escenas
+|   |   |   +---compromiso
+|   |   |   +---despedida
+|   |   |   +---luces-esperanza
+|   |   |   +---ofrecimiento
+|   |   |   +---oraciones
+|   |   |   +---portada
+|   |   |   +---reflexiones
+|   |   |   \---villancicos
+|   |   +---personajes
+|   |   |   +---angeles
+|   |   |   +---animales
+|   |   |   +---jose
+|   |   |   +---maria
+|   |   |   \---nino-jesus
+|   |   +---portal
+|   |   \---ui
+|   +---referencias
+|   |       referencia-sagrada-familia.webp
+|   |       
+|   +---revision
+|   |   +---aprobados
+|   |   \---pendientes
+|   \---textos
+|       +---consideraciones
+|       +---oraciones
+|       +---presentacion
+|       \---reflexiones
+\---tests
+        README.md
+        

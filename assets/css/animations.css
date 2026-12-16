@@ -1,0 +1,8 @@
+@media (prefers-reduced-motion:no-preference) {
+ .novena .btn,.novena .tool { transition:filter .18s ease,background-color .18s ease; }
+ .novena .candle-stage.is-lit::before { animation:candle-glow 2.6s ease-in-out infinite alternate; }
+ .novena .screen:not([hidden]) { animation:appear .25s ease-out both; }
+}
+@keyframes candle-glow { from { opacity:.55; transform:scale(.97); } to { opacity:1; transform:scale(1.04); } }
+@keyframes appear { from { opacity:0; transform:translateY(4px); } to { opacity:1; transform:translateY(0); } }
+@media (prefers-reduced-motion:reduce) { .novena *, .novena *::before,.novena *::after { animation:none!important; transition:none!important; scroll-behavior:auto!important; } }

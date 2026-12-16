@@ -1,0 +1,44 @@
+{
+  "nombre": "Acuarela de Belén",
+  "version": "1.0.0",
+  "paleta": {
+    "marfil": "#FAF3E5",
+    "azul": "#A4C6CD",
+    "dorado": "#D5A34F",
+    "madera": "#70401E",
+    "oliva": "#819279"
+  },
+  "css": [
+    "assets/css/theme.css",
+    "assets/css/main.css",
+    "assets/css/components.css",
+    "assets/css/animations.css",
+    "assets/css/responsive.css"
+  ],
+  "imagenes": {
+    "general": "assets/img/escenas/portada/portal-base.webp",
+    "estrella": "assets/img/elementos/estrella-belen.webp",
+    "vela_apagada": "assets/img/elementos/vela-apagada.webp",
+    "vela_encendida": "assets/img/elementos/vela-encendida.webp",
+    "maria": "assets/img/personajes/maria/maria-base.webp",
+    "jose": "assets/img/personajes/jose/jose-base.webp",
+    "nino_jesus": "assets/img/personajes/nino-jesus/nino-jesus-base.webp",
+    "gozos": "assets/img/personajes/angeles/gabriel-base.webp",
+    "reflexiones": [
+      "assets/img/escenas/reflexiones/dia-01.webp",
+      "assets/img/escenas/reflexiones/dia-02.webp",
+      "assets/img/escenas/reflexiones/dia-03.webp",
+      "assets/img/escenas/reflexiones/dia-04.webp",
+      "assets/img/escenas/reflexiones/dia-05.webp",
+      "assets/img/escenas/reflexiones/dia-06.webp",
+      "assets/img/escenas/reflexiones/dia-07.webp",
+      "assets/img/escenas/reflexiones/dia-08.webp",
+      "assets/img/escenas/reflexiones/dia-09.webp"
+    ]
+  },
+  "fuentes": {
+    "titulos": "Georgia, Times New Roman, serif",
+    "lectura": "system-ui, Segoe UI, Arial, sans-serif"
+  },
+  "zona_horaria": "America/Bogota"
+}

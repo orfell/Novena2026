@@ -1,0 +1,10 @@
+# Nuestra Novena de Aguinaldos · PWA
+1. Descargar `Novena_PWA_Programacion.zip` en D:\Novena y extraer aquí. Reemplazar index.html, manifest.json, service-worker.js y archivos JS homónimos de la estructura inicial. No reemplaza imágenes ni contenidos anteriores.
+2. Tener extraídos los paquetes gráficos, textos, oraciones, skin y el último cancionero (assets/pdf/Cancionero_2026.pdf).
+3. Ejecutar Iniciar_Novena.bat (Python 3 requerido). Mantener la consola abierta; si el navegador abrió antes del servidor, recargar http://localhost:8000/. No abrir index.html con doble clic: fetch y service worker necesitan HTTP.
+4. Probar portada, presentación, calendario, cada oración, vela, mural, PDF. Para instalar, usar el botón del navegador si está disponible o el menú de Chrome/Edge. En iPhone, Safari → Compartir → Añadir a pantalla de inicio.
+5. En GitHub, subir la raíz D:\Novena (index.html, assets, data, manifest.json, service-worker.js). En Settings → Pages → Deploy from a branch → main / (root). La ruta base es relativa; funciona en un repositorio de proyecto. No subir ZIP, originales de producción, datos privados ni secretos. El servidor local no se publica.
+6. El mural público necesita Supabase: seguir backend/README.md. Sin configurar funciona el encendido y la intención privada, no se muestran intenciones ficticias ni se envían datos.
+7. El contenido y las imágenes básicas se almacenan sin conexión tras la primera carga completa. El PDF se guarda al abrirlo si el navegador entrega una respuesta completa; YouTube y el mural público requieren conexión. No se incluyen MP3 todavía. Para actualizar el service worker cambia la versión CACHE.
+
+La vela corresponde al día real en Colombia (no a la fecha de una reflexión que se consulte). Se conserva entre pantallas y recargas mientras el almacenamiento local esté disponible. Cambia a apagada al día siguiente. La intención privada se elimina al volver a abrir la aplicación otro día. El compromiso del 24 es local. Las oraciones auxiliares se muestran desplegables y la consideración original se distingue de la reflexión. Se puede consultar cualquiera de los nueve días.

@@ -1,0 +1,2 @@
+# Consideraciones tradicionales
+Fray Fernando de Jesús Larrea, reformadas por la Madre María Ignacia (Bertilda Samper Acosta, 1856–1910). Edición Bogotá 1956, Hojas de Cultura Popular Colombiana; obra histórica de dominio público. Transcripción de consulta: https://angelguard.app/es/oraciones/novena-de-aguinaldos (acentos y erratas actualizados por esa fuente). Referencia de edición: https://novenadenavidad.org/ediciones/tradicional-1956. Se conservan separadas de las reflexiones vivenciales de la Familia Martínez Cuenca.
