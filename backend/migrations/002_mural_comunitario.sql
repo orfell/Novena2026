@@ -1,5 +1,6 @@
 -- Ejecutar en SQL Editor de Supabase (una vez). No poner service_role en el sitio.
 -- Mural activo 16-24 diciembre de 2026, horario colombiano.
+-- Publicación automática habilitada (status por defecto: 'approved').
 begin;
 create schema if not exists novena_private;
 revoke all on schema novena_private from public, anon, authenticated;
@@ -10,7 +11,7 @@ create table if not exists novena_private.intentions (
  intention text not null check (char_length(intention) between 1 and 300),
  display_name text not null default '' check (char_length(display_name)<=40),
  client_id text not null check (char_length(client_id) between 16 and 80),
- status text not null default 'pending' check (status in ('pending','approved','rejected'))
+ status text not null default 'approved' check (status in ('pending','approved','rejected'))
 );
 create table if not exists novena_private.amens (
  intention_id uuid not null references novena_private.intentions(id) on delete cascade,
@@ -30,7 +31,7 @@ begin
  -- Límite básico por navegador, no sustituye CAPTCHA ni rate limit de red.
  perform pg_advisory_xact_lock(hashtext(p_client));
  if (select count(*) from novena_private.intentions where client_id=p_client and prayer_date=d)>=3 then raise exception 'Límite diario alcanzado'; end if;
- insert into novena_private.intentions(intention,display_name,client_id) values(btrim(p_text),btrim(coalesce(p_name,'')),p_client) returning id into new_id;
+ insert into novena_private.intentions(intention,display_name,client_id,status) values(btrim(p_text),btrim(coalesce(p_name,'')),p_client,'approved') returning id into new_id;
  return new_id;
 end; $$;
 create or replace function public.novena_mural_hoy()
