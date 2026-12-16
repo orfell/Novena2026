@@ -1,0 +1,8 @@
+NUESTRA NOVENA DE AGUINALDOS · Luces de Esperanza 1.2
+
+1. Extraer aqui en D:\Novena, aceptar reemplazar archivos de programacion.
+2. Abrir docs\ACTIVAR-MURAL.md y seguir los pasos de Supabase.
+3. Abrir Configurar_Mural.html para generar config.js.
+4. Abrir index.html y entrar a Luces de Esperanza.
+
+IMPORTANTE: El ZIP no crea una base de datos en Internet. Es necesaria una configuracion inicial de Supabase. No reemplaza tus textos, imagenes, cancionero ni config.js.

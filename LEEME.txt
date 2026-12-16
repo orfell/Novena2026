@@ -1,0 +1,12 @@
+NUESTRA NOVENA DE AGUINALDOS - Reparacion de estructura v2.1
+
+1. Extraiga todos los archivos del ZIP en la misma carpeta.
+2. Ejecute Reparar_Estructura_Novena_v21.bat (doble clic).
+3. El destino es D:\Novena. No borre la estructura anterior.
+4. El BAT preserva los archivos existentes; agrega la regla /produccion/
+   a .gitignore cuando falta y regenera docs\arbol-directorios.txt.
+5. Si falta la referencia, el proceso continua con un aviso.
+6. Si hay error, copie el mensaje completo, incluida la etapa.
+
+La imagen incluida es la referencia original. No son recursos graficos nuevos.
+Revision estatica realizada; no se ha ejecutado en Windows en este entorno.
