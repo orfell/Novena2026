@@ -2,7 +2,7 @@
 (()=>{
 const S=NovenaStorage,M=NovenaMuro, cfg=NOVENA_CONFIG, main=document.querySelector('#contenido');
 const P='assets/img/escenas/portada/portal-base.webp', L='assets/img/elementos/vela-encendida.webp', U='assets/img/elementos/vela-apagada.webp';
-const files=['presentacion','reflexiones','oraciones','gozos','ofrecimiento','intenciones','consideraciones','vela'];let D={},serial=0,installEvent,wallTimer,songReturn=null,lastView='';
+const files=['presentacion','reflexiones','oraciones','gozos','ofrecimiento','intenciones','consideraciones','vela'];let D={},serial=0,installEvent,wallTimer,songReturn=null,lastView='',stopGozoAudio=null;
 const steps=['ofrecimiento','todos-los-dias','consideracion','santisima-virgen','san-jose','gozos','nino-jesus','villancicos','intenciones'];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const paras=arr=>(arr||[]).map(x=>`<p>${esc(x)}</p>`).join('');
@@ -15,7 +15,7 @@ function actualDay(){const t=S.today();return t.startsWith(`${cfg.year}-12-`)&&+
 function dayTitle(n){return `${15+n} de diciembre`;}
 function panel(title,art,content,n=0,scene=false){return `<article class="panel reading-panel screen"><header class="reading-header">${n?`<p class="eyebrow">${dayTitle(n)}</p>`:''}<h1>${esc(title)}</h1>${img(art,'',scene?'scene':'character')}</header>${ornament}<div class="reading">${content}</div></article>`;}
 function nav(n,s){const i=steps.indexOf(s);return `<nav class="prayer-nav" aria-label="Continuar la Novena">${btn(i>0?route(n,steps[i-1]):'#calendario','‹ Anterior','outline')}${btn(i<steps.length-1?route(n,steps[i+1]):'#mural',i<steps.length-1?'Continuar ›':'Luces de Esperanza ›')}</nav>`;}
-function set(html){main.innerHTML=html;main.focus({preventScroll:true});window.scrollTo(0,0);updateMini();}
+function set(html){if(stopGozoAudio){stopGozoAudio();stopGozoAudio=null;}main.innerHTML=html;main.focus({preventScroll:true});window.scrollTo(0,0);updateMini();}
 function updateMini(){S.purge();const x=S.candle();const el=document.querySelector('#mini-vela');el.src=x.lit?L:U;el.alt=x.lit?'Vela encendida':'Vela apagada';}
 function calendar(){return `<section class="section"><div class="section-heading"><h2>Los nueve días</h2></div><p class="calendar-intro">Un camino para redescubrir el verdadero sentido de la Navidad.</p><div class="day-grid">${D.reflexiones.map((r,i)=>`<a class="day-card" href="${route(i+1,'ofrecimiento')}" ${actualDay()===i+1?'aria-current="date"':''}>${img(dayimg(i+1),'','')}<div class="day-info"><span class="day-date">${dayTitle(i+1)}${actualDay()===i+1?' · Hoy':''}</span><span class="day-name">${esc(r.titulo)}</span><span class="muted">${esc(D.presentacion.ensenanzas[i].verbo)}</span></div></a>`).join('')}</div></section>`;}
 function home(){const p=D.presentacion;set(`<section class="panel hero screen"><div><p class="eyebrow">Navidad ${cfg.year}</p><h1>${esc(p.titulo)}</h1><p class="subtitle">${esc(p.subtitulo)}</p><p class="legado">${esc(p.legado)}</p><div class="actions">${btn(route(actualDay()||1,'ofrecimiento'),'Comenzar nuestra Novena')}${btn('#presentacion','Presentación','secondary')}${btn('#mural','Luces de Esperanza','outline')}</div></div>${img(P,'María, José y el Niño Jesús en el portal de Belén','hero-art')}</section>${ornament}<p class="motto">«${esc(p.lema)}»</p>${songCard()}${calendar()}<div class="actions action-links">${btn('#mural','Luces de Esperanza','outline')}</div>`);}
@@ -26,8 +26,41 @@ function offer(n){const o=D.ofrecimiento;set(panel(o.titulo,o.imagen,paras([o.mo
 function prayer(n,s){const p=D.oraciones.oraciones.find(x=>x.id===s);let text=paras(p.parrafos);for(const r of p.rezos_finales||[]){const aux=D.oraciones.oraciones_auxiliares[r.id];text+=`<details><summary>${esc(aux.titulo)} · ${r.repeticiones} ${r.repeticiones===1?'vez':'veces'}</summary><p>${esc(aux.texto)}</p>${r.alternativas?'<p>También puede rezarse tres veces, según la costumbre familiar.</p>':''}</details>`;}set(panel(p.titulo,p.imagen,text+nav(n,s),n));}
 function reflection(n){const r=D.reflexiones[n-1];const raw=r.contenido_markdown.split('\n').filter(x=>!x.startsWith('#')).join('\n');const blocks=raw.trim().split(/\n\s*\n/).map(x=>{const m=x.match(/^\*\*(Invitación|Pregunta):\*\*\s*(.*)/s);return m?`<div class="${m[1]==='Invitación'?'invitation':'question'}"><strong>${m[1]}:</strong> ${esc(m[2])}</div>`:`<p>${esc(x)}</p>`;}).join('');set(panel(r.titulo,dayimg(n),`<details><summary>Consideración tradicional del día</summary>${paras(D.consideraciones[n-1].parrafos)}</details><h2>Reflexión del día</h2>${blocks}${nav(n,'consideracion')}`,n,true));}
 const gozoTracks=["https://youtu.be/tReJt39fJMQ","https://www.youtube.com/watch?v=r-i78QURvt4","https://youtu.be/y4zb118iqL0","https://youtu.be/7M6B-3ofSis","https://youtu.be/ZuayJSgu2Ew"];
-function chorusLink(i){return `<a class="chorus-link" href="${gozoTracks[i%gozoTracks.length]}" target="_blank" rel="noopener noreferrer" aria-label="Escuchar coro ${i+1} en YouTube (abre otra pestaña)" title="Escuchar el coro en YouTube">Coro <span aria-hidden="true">♫</span></a>`;}
-function gozos(n){const g=D.gozos;set(panel(g.titulo,g.imagen,`<div class="refrain"><strong>${chorusLink(0)}</strong><br>${esc(g.coro_completo)}</div>${g.estrofas.map((x,i)=>`<p class="verse">${esc(x.texto)}</p><p class="chorus-cue">${chorusLink(i+1)}</p>`).join('')}${nav(n,'gozos')}`,n));}
+const gozoAudio=gozoTracks.map((_,i)=>`assets/audio/gozos/coro-${String(i+1).padStart(2,'0')}.mp3`);
+function chorusPlayer(i){return `<span class="chorus-control"><button class="chorus-play" type="button" data-chorus="${i}" aria-label="Reproducir coro ${i+1}"><span class="chorus-symbol" aria-hidden="true">▶</span><span class="chorus-label">Coro</span></button><span class="chorus-status" role="status"></span><a class="chorus-fallback" href="${gozoTracks[i%gozoTracks.length]}" target="_blank" rel="noopener noreferrer" hidden>Escuchar en YouTube</a></span>`;}
+function gozos(n){const g=D.gozos;set(panel(g.titulo,g.imagen,`<audio id="gozos-audio" preload="none" hidden></audio><div class="refrain">${chorusPlayer(0)}<br>${esc(g.coro_completo)}</div>${g.estrofas.map((x,i)=>`<p class="verse">${esc(x.texto)}</p><p class="chorus-cue">${chorusPlayer(i+1)}</p>`).join('')}${nav(n,'gozos')}`,n));bindGozoAudio();}
+function bindGozoAudio(){
+ const audio=main.querySelector('#gozos-audio'),buttons=[...main.querySelectorAll('.chorus-play')];if(!audio)return;
+ let active=null,state='idle',generation=0,closed=false;
+ function paint(b,s,message=''){
+  if(!b)return;if(b===active)state=s;
+  const i=Number(b.dataset.chorus)+1;
+  const running=s==='playing'||s==='loading';
+  b.classList.toggle('is-playing',running);
+  b.querySelector('.chorus-symbol').textContent=running?'❚❚':'▶';
+  b.querySelector('.chorus-label').textContent=running?'Pausar coro':s==='paused'?'Continuar coro':s==='error'?'Reintentar coro':'Coro';
+  b.setAttribute('aria-label',`${running?'Pausar':s==='paused'?'Continuar':s==='error'?'Reintentar':'Reproducir'} coro ${i}`);
+  const wrap=b.closest('.chorus-control');wrap.querySelector('.chorus-status').textContent=message;wrap.querySelector('.chorus-fallback').hidden=s!=='error';
+ }
+ function fail(b){if(closed||active!==b)return;generation++;audio.pause();paint(b,'error','No se pudo reproducir el audio.');}
+ async function play(b){
+  if(closed)return;
+  if(active===b&&(state==='playing'||state==='loading')){generation++;audio.pause();paint(b,'paused');return;}
+  if(active!==b||state==='error'||audio.ended){
+   generation++;if(active)paint(active,'idle');audio.pause();active=b;
+   audio.src=gozoAudio[Number(b.dataset.chorus)%gozoAudio.length];
+  }
+  const attempt=++generation;paint(b,'loading','Cargando…');
+  try{await audio.play();if(!closed&&active===b&&attempt===generation&&!audio.paused)paint(b,'playing');}
+  catch{if(!closed&&active===b&&attempt===generation)fail(b);}
+ }
+ buttons.forEach(b=>{b.onclick=()=>play(b);});
+ audio.addEventListener('playing',()=>{if(!closed&&active&&!audio.paused&&state==='loading')paint(active,'playing');});
+ audio.addEventListener('pause',()=>{if(!closed&&active&&state==='playing'&&audio.paused&&!audio.ended)paint(active,'paused');});
+ audio.addEventListener('ended',()=>{if(closed||!active)return;generation++;paint(active,'idle');active=null;state='idle';});
+ audio.addEventListener('error',()=>{if(!closed&&active&&audio.error)fail(active);});
+ stopGozoAudio=()=>{closed=true;generation++;audio.pause();audio.removeAttribute('src');audio.load();};
+}
 function songCard(){return `<section class="panel song-card" aria-labelledby="song-card-title">${img('assets/img/personajes/angeles/gabriel-base.webp','','song-art')}<div><h2 id="song-card-title">Nuestro cancionero navideño</h2><p>20 villancicos tradicionales para cantar en familia.</p>${btn('#villancicos','♫ Abrir cancionero')}</div></section>`;}
 function songs(n){set(panel('Villancicos', 'assets/img/personajes/angeles/gabriel-base.webp',`<p>Compartamos la alegría de la Navidad cantando en familia.</p><p>${btn('assets/pdf/Cancionero_2026.pdf','Abrir nuestro cancionero')}</p><p><a href="assets/pdf/Cancionero_2026.pdf" download>Descargar PDF · 20 villancicos</a></p>${n?nav(n,'villancicos'):btn(esc(songReturn?.hash||'#inicio'),songReturn?.hash.startsWith('#dia/')?'‹ Volver a mi lectura':songReturn?'‹ Volver':'Volver al inicio','outline')}`,n));const a=main.querySelector('a[href$=".pdf"]');a.target='_blank';a.rel='noopener';}
 function intentions(n){const p=D.intenciones;set(panel(p.titulo,p.imagen,paras([p.monicion])+p.peticiones.map(x=>`<p>${esc(x.texto)}</p><p class="refrain">${esc(p.respuesta)}</p>`).join('')+paras([p.momento_de_silencio,...p.oracion_final])+(n===9?`<div class="field"><label for="compromiso">Mi compromiso de Navidad (privado)</label><textarea id="compromiso" maxlength="500">${esc(S.read('compromiso',''))}</textarea><button class="btn btn-secondary" id="guardar-compromiso">Guardar compromiso</button><p class="status" id="compromiso-status" role="status"></p></div>`:'')+nav(n,'intenciones'),n,true));if(n===9)document.querySelector('#guardar-compromiso').onclick=()=>{const ok=S.write('compromiso',document.querySelector('#compromiso').value);document.querySelector('#compromiso-status').textContent=ok?'Guardado solo en este dispositivo.':'Guardado durante esta sesión.';};}
