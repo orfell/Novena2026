@@ -1,5 +1,5 @@
 // Actualiza CACHE al publicar una nueva versión. Rutas relativas: GitHub Pages compatible.
-const CACHE='novena-2026-v1.2.4';
+const CACHE='novena-2026-v1.2.5';
 const CORE=[
   "./",
   "assets/css/animations.css",
@@ -32,7 +32,7 @@ const CORE=[
   "assets/img/personajes/maria/maria-base.webp",
   "assets/img/personajes/nino-jesus/nino-jesus-base.webp",
   "assets/img/ui/iconos.svg",
-  "assets/js/app.js?v=1.2.4",
+  "assets/js/app.js?v=1.2.5",
   "assets/js/contenidos-locales.js?v=1.1.0",
   "assets/js/config.js",
   "assets/js/muro.js?v=1.2.0",
