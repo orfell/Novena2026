@@ -29,3 +29,5 @@
 
 /* Gozos: el coro completo se muestra una vez; indicacion breve tras las estrofas. */
 .novena .reading .chorus-cue{font-weight:700;font-style:italic;color:var(--blue-ink);margin:.2rem 0 1.35rem;padding:.25rem 0;border-bottom:1px solid var(--line)}
+
+.novena .reading .chorus-link{display:inline-flex;align-items:center;gap:.35em;min-height:44px;color:var(--blue-ink);font-weight:700;text-decoration:underline;text-underline-offset:.2em}
