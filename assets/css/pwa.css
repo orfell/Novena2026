@@ -26,3 +26,6 @@
  .novena .song-card .song-art{max-height:100px;margin:auto}
  .novena .song-card .btn{width:100%}
 }
+
+/* Gozos: el coro completo se muestra una vez; indicacion breve tras las estrofas. */
+.novena .reading .chorus-cue{font-weight:700;font-style:italic;color:var(--blue-ink);margin:.2rem 0 1.35rem;padding:.25rem 0;border-bottom:1px solid var(--line)}
