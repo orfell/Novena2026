@@ -1,9 +1,9 @@
 // Actualiza CACHE al publicar una nueva versión. Rutas relativas: GitHub Pages compatible.
-const CACHE='novena-2026-v1.3.1';
+const CACHE='novena-2026-v1.3.2';
 const CORE=[
   "./",
   "youtube.html",
-  "assets/js/youtube.js?v=1.3.1",
+  "assets/js/youtube.js?v=1.3.2",
   "assets/audio/gozos/coro-01.mp3",
   "assets/audio/gozos/coro-02.mp3",
   "assets/audio/gozos/coro-03.mp3",

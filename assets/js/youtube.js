@@ -17,12 +17,14 @@
  if(!android&&!ios){msg.textContent='Abriendo YouTube en el navegador…';openLink.hidden=false;location.replace(href);return;}
  openApp.hidden=false;
  if(android){
-  const fallback=new URL(location.href);fallback.search='';for(const [k,v] of watch.searchParams)fallback.searchParams.set(k,v);fallback.searchParams.set('fallback','1');
-  openApp.href='intent://www.youtube.com/watch?'+watch.searchParams.toString()+'#Intent;scheme=https;package=com.google.android.youtube;action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;S.browser_fallback_url='+encodeURIComponent(fallback.href)+';end';
-  msg.textContent=params.get('fallback')==='1'?'No se pudo abrir la aplicación. Comprueba que YouTube esté instalada y habilitada para abrir enlaces.':'Toca el botón para abrir el villancico en la aplicación de YouTube.';
+  // Compatibilidad con enlaces de retorno de la version anterior.
+  if(params.get('fallback')==='1'){msg.textContent='Abriendo YouTube en el navegador…';openApp.hidden=true;openLink.hidden=false;location.replace(href);return;}
+  // Chrome abre directamente la URL web si la aplicacion no esta disponible.
+  openApp.href='intent://www.youtube.com/watch?'+watch.searchParams.toString()+'#Intent;scheme=https;package=com.google.android.youtube;action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;S.browser_fallback_url='+encodeURIComponent(href)+';end';
+  msg.textContent='Toca el botón para escuchar el villancico. Si no tienes instalada la aplicación, se abrirá en el navegador.';
   openLink.hidden=false;
  }else{
   openApp.href=href;
-  msg.textContent='Toca el botón para abrir YouTube. Si aparece el navegador, pulsa Abrir en YouTube y permite que se abran sus enlaces.';
+  msg.textContent='Toca el botón para escuchar el villancico. Si no tienes instalada la aplicación, se abrirá en el navegador.';
  }
 })();
