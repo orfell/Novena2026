@@ -1,5 +1,5 @@
 // Actualiza CACHE al publicar una nueva versión. Rutas relativas: GitHub Pages compatible.
-const CACHE='novena-2026-v1.3.2';
+const CACHE='novena-2026-v1.3.3';
 const CORE=[
   "./",
   "youtube.html",
@@ -7,8 +7,7 @@ const CORE=[
   "assets/audio/gozos/coro-01.mp3",
   "assets/audio/gozos/coro-02.mp3",
   "assets/audio/gozos/coro-03.mp3",
-  "assets/audio/gozos/coro-04.mp3",
-  "assets/audio/gozos/coro-05.mp3",
+  "assets/audio/gozos/coro-04.mp3?v=1.3.3",
   "assets/css/animations.css",
   "assets/css/components.css",
   "assets/css/main.css",
@@ -39,7 +38,7 @@ const CORE=[
   "assets/img/personajes/maria/maria-base.webp",
   "assets/img/personajes/nino-jesus/nino-jesus-base.webp",
   "assets/img/ui/iconos.svg",
-  "assets/js/app.js?v=1.3.1",
+  "assets/js/app.js?v=1.3.3",
   "assets/js/contenidos-locales.js?v=1.1.0",
   "assets/js/config.js",
   "assets/js/muro.js?v=1.2.0",
@@ -78,5 +77,5 @@ async function chorusResponse(request){
  const headers=new Headers(full.headers);headers.delete('content-encoding');headers.set('Content-Type','audio/mpeg');headers.set('Accept-Ranges','bytes');headers.set('Content-Length',String(end-start+1));headers.set('Content-Range',`bytes ${start}-${end}/${size}`);
  return new Response(bytes.slice(start,end+1),{status:206,statusText:'Partial Content',headers});
 }
-self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!=='GET'||u.origin!==self.location.origin||!u.href.startsWith(self.registration.scope))return;if(/^assets\/audio\/gozos\/coro-0[1-5]\.mp3$/.test(u.href.slice(self.registration.scope.length))){e.respondWith(chorusResponse(r));return;}if(r.headers.has('range'))return;
+self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!=='GET'||u.origin!==self.location.origin||!u.href.startsWith(self.registration.scope))return;if(/^assets\/audio\/gozos\/coro-0[1-4]\.mp3$/.test(u.href.slice(self.registration.scope.length).split('?')[0])){e.respondWith(chorusResponse(r));return;}if(r.headers.has('range'))return;
  e.respondWith((async()=>{const c=await caches.open(CACHE);if(r.mode==='navigate'||u.pathname.endsWith('/assets/js/config.js')){try{const res=await fetch(r);if(res.ok)await c.put(r,res.clone());return res;}catch{return await c.match(r)||(r.mode==='navigate'?await c.match('index.html'):Response.error());}}const hit=await c.match(r);if(hit)return hit;const res=await fetch(r);if(res.ok&&res.type==='basic')await c.put(r,res.clone());return res;})());});
