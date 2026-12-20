@@ -4,9 +4,11 @@
   --tinta:#493322; --muted:#6C5140; --paper:#FFFCF6; --line:#DCC9A8; --blue-ink:#304E55;
   --font-title: Georgia, 'Times New Roman', serif;
   --font-body: system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
-  --reading-size: 1.125rem;
+  --reading-size: 1.1666667rem;
   --radius: 20px; --shadow:0 5px 24px #70401e0d;
 }
 html[data-text='small'] { --reading-size:1rem; }
-html[data-text='large'] { --reading-size:1.3rem; }
+html[data-text='large'] { --reading-size:1.3333333rem; }
 html[data-text='xlarge'] { --reading-size:1.5rem; }
+html[data-text='xxlarge'] { --reading-size:1.8333333rem; }
+html[data-text='xxxlarge'] { --reading-size:2.1666667rem; }
